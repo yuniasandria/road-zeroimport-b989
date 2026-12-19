@@ -13,3 +13,5 @@ Design: integers are parsed with the C scanner from `_json` directly (no `json` 
 ![reward](https://make.fun/badge/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5/yuniasandria/road-zeroimport-b989/reward.svg)
 
 Bounty: https://make.fun/bounty/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5
+
+[Bounty page](https://make.fun/bounty/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5)
